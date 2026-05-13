@@ -1,5 +1,8 @@
 # Day 10 Reliability Final Report
 
+Student: Vũ Duy Linh  
+Student ID: 2A202600460
+
 ## Architecture summary
 
 The gateway checks cache first, then routes requests through per-provider circuit breakers.
